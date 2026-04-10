@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/reset.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+    <title>ToDoApp</title>
+</head>
+<body>
+ <div class="app">
+    <header class="header-app">
+        <img src="./assets/img/menu 1.svg" alt="logo" class="header-logo">
+        <h1 class="header-title">To-Do App</h1>
+    </header>
+    <div class="app-main">
+        <div class="app-dashboard">
+            <ul class="todo-categories">
+                <li class="todo-categories-btn todo-btn__active">All</li>
+                <li class="todo-categories-btn">Completed</li>
+                <li class="todo-categories-btn">Active</li>
+            </ul>
+        </div>
+    </div>
+    <div class="todo-part">
+        <input type="text" id="todo-input" placeholder="Add a new task..."> 
+        <button id="add-btn">Add</button>
+
+        <ul id="todo-items"></ul>
+        <div class="add-button">
+            <button class="add-btn">+</button>
+        </div>
+    </div>
+ </div>
+</body>
+</html>
